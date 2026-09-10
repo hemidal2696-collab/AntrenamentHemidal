@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Antrenament">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0C1310">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAD+klEQVR4nO3bbVITQRSG0QnlBnChuATjEmShsgT8YUFFCMl89EzPfeecX1gWYeh+uHa68DTsxOP56bX3MzDfy/n51PsZhmEYuj2EgLP1CnzTLyriY9oy7tW/kIi5tHbcq724kLllrbCbv6iQmaJ12A8tX0zMTNW6mSY/HUKmhRbTevGEFjOttGhpUdBiprWlTc0a8UJmC3OOIJMntJjZypzWJgUtZrY2tbnRQYuZXqa01/QeGnobFbTpTG9jG7wbtJjZizEt3gxazOzNvSadoYnyZdCmM3t1q82rQYuZvfuqUUcOonwK2nSmimutmtBE+S9o05lqPjZrQhNF0ER5D9pxg6ou2zWhiSJoojwMg+MG9b01bEITRdBEETRRTs7PJDGhiSJoogiaKIImiqCJImiiCJoogiaKoIkiaKIImiiCJoqgiSJoogiaKIImiqCJImiiCJoogiaKoIkiaKIImiiCJoqgiSJoogiaKIImiqCJImiiCJoogiaKoInyrfcDLPXn5+/3j7//+vHpz1yXum6lJ/TlJsz5+6NKXreyQY9d9Mqbs4b0dSsZ9NTFrro5rR1h3coFPXeRK25OS0dZt3JBwy2CJoqgibKLe+gx57TKd6MpKuxT9wmdfo2Uoso+dQ36CNdICSrtU7egxZmt1/52P3JAS4ImiqCJImii7OIeeiveiOYzoYkiaKIImiiCJoqgiSJoogiaKIImiqCJImiiCJoogibKoX45qfd/4OzpKL+YZUITRdBEETRRBE2UbkEf+Q3aEfTa364Teuo37Yegj0r71P3IMfabF3NfVfZpF/fQvReBcSrsU/cJDS0JmiiCJkq5oOee4yqc/9Z0lHUrF/Qw1LpG2pMjrFvJoIehzjXS3qSvW9mgh+H+olfdlLUlr9vp8fz02vshoJXSExo+EjRRBE0UQRNF0EQRNFEETRRBE0XQRBE0UQRNFEETRdBEETRRBE0UQRNF0EQRNFEETRRBE0XQRBE0UQRNFEETRdBEETRRBE0UQRNF0EQRNFEETRRBE+Xh5fx86v0Q0MLL+flkQhNF0EQRNFEehuHf2aP3g8ASbw2b0EQRNFHeg3bsoKrLdk1oogiaKP8F7dhBNR+bNaGJ8iloU5oqrrVqQhPlatCmNHv3VaNfTmhRs1e32nTkIMrNoE1p9uZek3cntKjZizEtjjpyiJrexjboDE2U0UGb0vQypb1JE1rUbG1qc5OPHKJmK3NaWxTn4/npdcnnwzVLhuaiN4WmNa0tbWrxLYeoaaVFS01jdARhjpZDsek9tGnNVK2bWS1A05pb1hp+q09UYXNp7X/FNz0iiPuYtjyKdjvzijtbr/dTu3kTJ/Da9nIh8BeFSCRzwXFbvgAAAABJRU5ErkJggg==">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAD+klEQVR4nO3bbVITQRSG0QnlBnChuATjEmShsgT8YUFFCMl89EzPfeecX1gWYeh+uHa68DTsxOP56bX3MzDfy/n51PsZhmEYuj2EgLP1CnzTLyriY9oy7tW/kIi5tHbcq724kLllrbCbv6iQmaJ12A8tX0zMTNW6mSY/HUKmhRbTevGEFjOttGhpUdBiprWlTc0a8UJmC3OOIJMntJjZypzWJgUtZrY2tbnRQYuZXqa01/QeGnobFbTpTG9jG7wbtJjZizEt3gxazOzNvSadoYnyZdCmM3t1q82rQYuZvfuqUUcOonwK2nSmimutmtBE+S9o05lqPjZrQhNF0ER5D9pxg6ou2zWhiSJoojwMg+MG9b01bEITRdBEETRRTs7PJDGhiSJoogiaKIImiqCJImiiCJoogiaKoIkiaKIImiiCJoqgiSJoogiaKIImiqCJImiiCJoogiaKoIkiaKIImiiCJoqgiSJoogiaKIImiqCJImiiCJoogiaKoInyrfcDLPXn5+/3j7//+vHpz1yXum6lJ/TlJsz5+6NKXreyQY9d9Mqbs4b0dSsZ9NTFrro5rR1h3coFPXeRK25OS0dZt3JBwy2CJoqgibKLe+gx57TKd6MpKuxT9wmdfo2Uoso+dQ36CNdICSrtU7egxZmt1/52P3JAS4ImiqCJImii7OIeeiveiOYzoYkiaKIImiiCJoqgiSJoogiaKIImiqCJImiiCJoogibKoX45qfd/4OzpKL+YZUITRdBEETRRBE2UbkEf+Q3aEfTa364Teuo37Yegj0r71P3IMfabF3NfVfZpF/fQvReBcSrsU/cJDS0JmiiCJkq5oOee4yqc/9Z0lHUrF/Qw1LpG2pMjrFvJoIehzjXS3qSvW9mgh+H+olfdlLUlr9vp8fz02vshoJXSExo+EjRRBE0UQRNF0EQRNFEETRRBE0XQRBE0UQRNFEETRdBEETRRBE0UQRNF0EQRNFEETRRBE0XQRBE0UQRNFEETRdBEETRRBE0UQRNF0EQRNFEETRRBE+Xh5fx86v0Q0MLL+flkQhNF0EQRNFEehuHf2aP3g8ASbw2b0EQRNFHeg3bsoKrLdk1oogiaKP8F7dhBNR+bNaGJ8iloU5oqrrVqQhPlatCmNHv3VaNfTmhRs1e32nTkIMrNoE1p9uZek3cntKjZizEtjjpyiJrexjboDE2U0UGb0vQypb1JE1rUbG1qc5OPHKJmK3NaWxTn4/npdcnnwzVLhuaiN4WmNa0tbWrxLYeoaaVFS01jdARhjpZDsek9tGnNVK2bWS1A05pb1hp+q09UYXNp7X/FNz0iiPuYtjyKdjvzijtbr/dTu3kTJ/Da9nIh8BeFSCRzwXFbvgAAAABJRU5ErkJggg==">
+<title>Antrenament</title>
+<style>
+:root{
+  --bg:#0C1310;--surface:#1C2A24;--surface2:#26332C;--ink:#F3F8F5;--muted:#C6D4CD;--faint:#93A29B;
+  --hair:#37473F;--chip:#2B3831;--chiptext:#D6E2DC;
+}
+body[data-person="vlad"]{--accent:#20B79F;--accent-deep:#178C7A;--accent-soft:#17423A;--onacc:#08120F;}
+body[data-person="diana"]{--accent:#F0966F;--accent-deep:#D2744E;--accent-soft:#3F2A20;--onacc:#1B0E07;}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html,body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,system-ui,sans-serif;
+  font-size:16px;line-height:1.45;}
+body{padding-bottom:150px;}
+
+header{position:sticky;top:0;z-index:20;background:rgba(12,19,16,.94);
+  backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);
+  border-bottom:1px solid var(--hair);padding:10px 14px 10px;
+  padding-top:calc(10px + env(safe-area-inset-top));}
+.htop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px;}
+.brand{font-weight:800;font-size:18px;letter-spacing:-.01em;}
+.brand span{color:var(--accent);}
+.seg{display:inline-flex;background:var(--chip);border-radius:10px;padding:3px;gap:2px;}
+.seg button{border:0;background:transparent;color:var(--muted);font-weight:700;font-size:13px;
+  padding:7px 13px;border-radius:8px;cursor:pointer;}
+.seg button.on{background:var(--surface2);}
+.seg button.on[data-p="vlad"]{color:#20B79F;}
+.seg button.on[data-p="diana"]{color:#F0966F;}
+.days{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch;}
+.days::-webkit-scrollbar{display:none;}
+.days button{flex:none;border:1px solid var(--hair);background:var(--surface);color:var(--muted);
+  font-weight:600;font-size:13px;padding:8px 13px;border-radius:999px;cursor:pointer;white-space:nowrap;}
+.days button.on{background:var(--accent);color:var(--onacc);border-color:var(--accent);}
+.pbar{height:8px;background:var(--chip);border-radius:999px;margin-top:11px;overflow:hidden;}
+.pfill{height:100%;width:0;background:var(--accent);border-radius:999px;transition:width .25s;}
+.pmeta{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-top:6px;}
+
+main{padding:14px 14px 0;max-width:640px;margin:0 auto;}
+
+.card{background:var(--surface);border:1px solid var(--hair);border-radius:14px;
+  padding:14px 14px 15px;margin-bottom:12px;}
+.card.done{opacity:.5;}
+.card.split{border-left:3px solid var(--accent);}
+.card.ss{border-left:3px solid var(--accent);}
+.crow{display:flex;align-items:flex-start;gap:11px;}
+.num{font-weight:800;font-size:17px;color:var(--accent);min-width:20px;line-height:1.3;}
+.nm{font-weight:700;font-size:16.5px;line-height:1.25;color:var(--ink);}
+.tgt{font-size:13px;color:var(--faint);margin-top:2px;}
+.who{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;
+  padding:3px 8px;border-radius:5px;color:var(--onacc);background:var(--accent);margin-bottom:6px;}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:11px 0 0 31px;}
+.chip{font-size:12.5px;font-weight:700;background:var(--chip);color:var(--chiptext);border-radius:7px;padding:5px 9px;
+  font-variant-numeric:tabular-nums;}
+.steps{margin:12px 0 0 31px;padding:0;list-style:none;counter-reset:s;}
+.steps li{position:relative;padding-left:24px;margin:7px 0;font-size:14px;color:var(--muted);line-height:1.45;}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:1px;
+  width:17px;height:17px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+  font-size:10.5px;font-weight:800;display:flex;align-items:center;justify-content:center;}
+.cue{font-size:14px;color:var(--ink);font-style:italic;margin:12px 0 0 31px;
+  padding:8px 12px;background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:0 9px 9px 0;}
+.cue b{font-style:normal;font-weight:800;color:var(--accent);font-size:11px;letter-spacing:.06em;
+  text-transform:uppercase;display:block;margin-bottom:3px;}
+.controls{display:flex;align-items:center;gap:8px;margin:13px 0 0 31px;flex-wrap:wrap;}
+.chk{width:56px;height:44px;border-radius:11px;border:2px solid;font-size:22px;font-weight:800;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .05s;line-height:1;}
+.chk:active{transform:scale(.9);}
+.chk.no{border-color:#E2544B;color:#E2544B;background:rgba(226,84,75,.14);}
+.chk.yes{border-color:#33C46E;background:#33C46E;color:#06140C;}
+.wt{width:82px;height:44px;border:1.5px solid var(--hair);border-radius:11px;padding:0 10px;
+  font-size:15px;font-weight:700;color:var(--ink);background:var(--surface2);text-align:center;}
+.wt::placeholder{color:var(--faint);font-weight:500;}
+.rest{height:44px;border:1.5px solid var(--accent-soft);background:var(--accent-soft);color:var(--accent);
+  font-weight:800;font-size:14px;border-radius:11px;padding:0 14px;cursor:pointer;font-variant-numeric:tabular-nums;}
+.rest:active{opacity:.8;}
+.hist{font-size:12.5px;color:var(--faint);margin:10px 0 0 31px;}
+.hist b{color:var(--muted);font-weight:800;}
+.sslabel{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 4px;}
+.ssnote{font-size:13px;color:var(--muted);font-style:italic;margin:12px 0 0;}
+.sssub{margin-top:14px;padding-top:14px;border-top:1px dashed var(--hair);}
+.sssub.first{border-top:0;padding-top:4px;margin-top:8px;}
+.warmnote{font-size:13.5px;color:var(--muted);margin:4px 0 0 31px;}
+
+.actions{max-width:640px;margin:6px auto 30px;padding:0 14px;display:flex;flex-direction:column;gap:9px;}
+.btn{width:100%;padding:14px;border-radius:12px;font-weight:800;font-size:14.5px;cursor:pointer;border:1px solid var(--hair);}
+.btn.primary{background:var(--accent);color:var(--onacc);border-color:var(--accent);}
+.btn.ghost{background:var(--surface);color:var(--muted);}
+
+#timer{position:fixed;left:0;right:0;bottom:0;z-index:40;transform:translateY(130%);transition:transform .25s;
+  background:var(--accent-deep);color:#fff;padding:14px 16px calc(16px + env(safe-area-inset-bottom));
+  display:flex;align-items:center;gap:14px;box-shadow:0 -6px 24px rgba(0,0,0,.45);}
+#timer.show{transform:translateY(0);}
+#timer.ring{animation:flash .5s ease 3;}
+@keyframes flash{50%{background:var(--accent);}}
+#tcount{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;min-width:96px;letter-spacing:.02em;}
+.tlabel{font-size:12px;opacity:.92;}
+.tbtns{margin-left:auto;display:flex;gap:8px;}
+.tbtns button{border:0;border-radius:10px;font-weight:800;font-size:14px;padding:11px 14px;cursor:pointer;}
+.tadd{background:rgba(255,255,255,.2);color:#fff;}
+.tstop{background:#fff;color:#0F2A24;}
+.hint{font-size:12.5px;color:var(--faint);text-align:center;margin:0 auto 30px;max-width:640px;padding:0 16px;}
+.hint b{color:var(--muted);}
+</style>
+</head>
+<body data-person="vlad">
+<header>
+  <div class="htop">
+    <div class="brand">Antre<span>nament</span></div>
+    <div class="seg person" id="person">
+      <button data-p="vlad" class="on">Vlad</button>
+      <button data-p="diana">Diana</button>
+    </div>
+  </div>
+  <div class="days" id="days"></div>
+  <div class="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="pmeta"><span id="pday"></span><span id="ptxt"></span></div>
+</header>
+
+<main id="main"></main>
+<div class="actions">
+  <button class="btn primary" id="finish">Încheie sesiunea (salvează în istoric)</button>
+  <button class="btn ghost" id="reset">Resetează bifele zilei</button>
+</div>
+<div class="hint">Ține minte greutățile, istoricul si bifele pe telefon. Pentru app: Safari -&gt; Share -&gt; <b>Add to Home Screen</b>.</div>
+
+<div id="timer">
+  <div><div id="tcount">0:00</div><div class="tlabel">Pauză</div></div>
+  <div class="tbtns"><button class="tadd" id="tadd">+15s</button><button class="tstop" id="tstop">Gata</button></div>
+</div>
+
+<script>
+const DATA = {"warm": {"label": "Încălzire", "type": "warm", "items": [{"name": "Pisica - cămila", "note": "8 respirații lente · spate/lombar"}, {"name": "Acul prin urechea acului", "note": "6/parte · spate sus"}, {"name": "Răsucire lombară culcat", "note": "5/parte, ține 2-3 sec · lombar/șold"}, {"name": "Figura 4 culcat", "note": "20 sec/parte · șold/fesier"}, {"name": "Fandare joasă în genunchi", "note": "20 sec/parte · flexor șold"}, {"name": "Deschidere de piept la cadru", "note": "20 sec/parte · piept"}, {"name": "Întindere triceps deasupra capului", "note": "20 sec/parte · brațe"}]}, "A1": {"label": "Ziua A1", "sub": "Full body", "list": [{"sp": true, "d": {"name": "Hip Thrust", "tgt": "Fesieri / lanț posterior", "sch": "3 x 6-10", "rir": "2-3", "rest": "2-2.5 min", "rs": 150, "steps": ["Omoplații pe marginea băncii, bara peste șolduri, tălpile la lățimea umerilor.", "Împinge prin călcâie până corpul e drept (umeri-șold-genunchi în linie).", "Strânge fesierii 1 sec sus, apoi coboară controlat 2-3 sec."], "cue": "Genunchii la ~90°, nu-i lăsa să cadă în interior; bărbia în piept."}, "v": {"name": "Cable Pull-Through", "tgt": "Fesieri / femurali (hinge)", "sch": "3 x 8-12", "rir": "2-3", "rest": "2-2.5 min", "rs": 150, "steps": ["Cu spatele la cablul jos, funia trecută între picioare, prinsă cu ambele mâini.", "Pași mici în față pentru tensiune; du șoldurile în spate cu spatele neutru.", "Extinde șoldurile înainte strângând fesierii sus; revino controlat."], "cue": "Mișcarea vine din șolduri, nu din spate; genunchii doar puțin îndoiți."}}, {"name": "Lat Pulldown priză neutră", "tgt": "Spate (lățime)", "sch": "3 x 8-12", "rir": "2-3", "rest": "2 min", "rs": 120, "steps": ["Fixează perna pe coapse; prinde mânerul, brațele întinse complet sus.", "Trage coatele drept în jos până mânerul atinge pieptul superior.", "Revino lent 2-3 sec până la întindere completă, fără să ridici umerii."], "cue": "Coatele în jos spre buzunarul din spate; pieptul sus, fără să te lași pe spate."}, {"name": "Chest Press la aparat", "tgt": "Piept", "sch": "3 x 8-12", "rir": "2-3", "rest": "2 min", "rs": 120, "steps": ["Reglează scaunul ca mânerele să fie la nivelul pieptului mijlociu.", "Omoplații strânși, spatele lipit de spătar; împinge controlat.", "Nu bloca violent coatele sus; coboară lent 2-3 sec."], "cue": "Coborâre lentă, simți întinderea pe piept."}, {"name": "Leg Curl din șezut", "tgt": "Femurali", "sch": "3 x 10-15", "rir": "1-2", "rest": "90 sec", "rs": 90, "steps": ["Perna pe glezne, suportul strâns pe coapse.", "Trage călcâiele sub scaun controlat; ține 1 sec jos.", "Revino lent, fără să zboare greutatea."], "cue": "Controlat tot drumul, mai ales la revenire."}, {"name": "Ridicări laterale", "tgt": "Umeri (lateral)", "sch": "3 x 12-20", "rir": "1-2", "rest": "60-90 sec", "rs": 75, "steps": ["Coatele ușor îndoite, gantere pe lângă corp.", "Ridică lateral până la nivelul umerilor, condus de coate.", "Coboară lent, fără balans din corp."], "cue": "Condu cu coatele, nu cu palmele."}, {"sp": true, "d": {"name": "Abducție de șold la aparat", "tgt": "Gluteus medius", "sch": "3 x 15-20", "rir": "1-2", "rest": "60 sec", "rs": 60, "steps": ["Reglează pernele pe exteriorul coapselor.", "Ușor aplecată în față pentru a prinde fesierul.", "Împinge genunchii spre exterior până la capăt; ține 1 sec, revino lent."], "cue": "Fără să lași greutatea să te tragă brusc înapoi."}, "v": {"name": "Incline Dumbbell Curl", "tgt": "Biceps (întindere)", "sch": "3 x 8-12", "rir": "1-2", "rest": "60-90 sec", "rs": 75, "steps": ["Culcat pe spate pe banca înclinată 45-60°, brațele atârnând în spate.", "Cu coatele fixe, flexează spre umeri fără să tragi cotul în față.", "Coboară lent 3 sec până la întindere completă."], "cue": "Brațul complet în spate = întindere maximă, cel mai bun stimul."}}, {"ss": true, "note": "Gambe, apoi imediat Pallof (fără pauză). Apoi 45-60 sec si reia. De 3 ori.", "a": {"name": "Ridicări pe vârfuri (gambe)", "tgt": "Gambe", "sch": "3 x 12-20", "rir": "1-2", "rest": "45-60 sec", "rs": 60, "steps": ["Vârfurile pe marginea suportului, călcâiele libere în aer.", "Coboară controlat până simți întinderea jos (2 sec).", "Ridică-te complet pe vârfuri, ține 1 sec sus."], "cue": "Amplitudine completă: întindere jos, contracție maximă sus."}, "b": {"name": "Pallof Press la cablu", "tgt": "Core (anti-rotație)", "sch": "3 x 12/parte", "rir": "1-2", "rest": "", "rs": 0, "steps": ["Perpendicular pe cablu, mânerul la piept cu ambele mâini.", "Împinge drept în față fără să te răsucești; ține 1-2 sec.", "Revino la piept controlat. Schimbă partea."], "cue": "Fii statuie - nu lăsa cablul să te răsucească."}}]}, "B1": {"label": "Ziua B1", "sub": "Full body", "list": [{"name": "Leg Press", "tgt": "Cvadriceps / fesieri", "sch": "3 x 10-15", "rir": "2-3", "rest": "2-2.5 min", "rs": 150, "steps": ["Tălpile la lățimea umerilor pe platformă.", "Împinge din călcâie; coboară controlat 2-3 sec.", "Coboară doar cât bazinul rămâne lipit de scaun; nu bloca genunchii sus."], "cue": "Fără să se ridice fundul de pe scaun."}, {"name": "Ramat la cablu (priză neutră)", "tgt": "Spate (grosime)", "sch": "3 x 8-12", "rir": "2-3", "rest": "2 min", "rs": 120, "steps": ["Genunchii ușor îndoiți, spate drept, piept sus, brațele întinse.", "Trage spre buric ducând coatele pe lângă corp; strânge omoplații.", "Revino controlat până la întindere, fără să te legeni."], "cue": "Trage cotul pe lângă corp, nu larg."}, {"name": "Împins umeri din șezut", "tgt": "Umeri (presă)", "sch": "3 x 8-12", "rir": "2-3", "rest": "2 min", "rs": 120, "steps": ["Spate sprijinit de spătar, abdomen ferm, tălpile pe podea.", "Împinge ganterele deasupra capului fără să blochezi violent.", "Coboară controlat până la nivelul urechilor."], "cue": "Coloana neutră, nu arcui lombarul."}, {"name": "Triceps la cablu (funie)", "tgt": "Triceps", "sch": "3 x 10-15", "rir": "1-2", "rest": "60-90 sec", "rs": 75, "steps": ["Coatele lipite de coaste, prinde funia.", "Împinge în jos până la extensie completă; desparte funia și ține 1 sec.", "Revino doar din antebraț, cotul rămâne fix."], "cue": "Cotul nu se mișcă; lucrează doar antebrațul."}, {"name": "Ridicări laterale la cablu", "tgt": "Umeri (lateral)", "sch": "3 x 12-20", "rir": "1-2", "rest": "60-90 sec", "rs": 75, "steps": ["Perpendicular pe cablu, mânerul în mâna dinspre exterior.", "Ridică lateral până la nivelul umărului, controlat.", "Coboară lent. Schimbă brațul."], "cue": "Tensiune constantă de la cablu; fără balans."}, {"sp": true, "d": {"name": "Glute Cable Kickback", "tgt": "Gluteus maximus", "sch": "3 x 12-15/picior", "rir": "1-2", "rest": "60 sec", "rs": 60, "steps": ["Gleznieră pe gleznă, aplecată la 45°, ține-te de suport, spate rigid.", "Împinge călcâiul drept în spate prin extensie de șold.", "Strânge fesierul 1 sec sus; revino controlat. Start stângul."], "cue": "Ca și cum ai închide o ușă grea cu talpa."}, "v": {"name": "Hammer Curl", "tgt": "Biceps / brachialis", "sch": "3 x 10-12", "rir": "1-2", "rest": "60-90 sec", "rs": 75, "steps": ["Palmele față în față, coatele lângă coaste.", "Flexează păstrând priza neutră (ciocan).", "Coboară controlat, fără balans din umeri."], "cue": "Priza neutră țintește brachialis, care îngroașă brațul."}}, {"ss": true, "note": "Gambe, apoi imediat Pallof (fără pauză). Apoi 45-60 sec si reia. De 3 ori.", "a": {"name": "Ridicări pe vârfuri (gambe)", "tgt": "Gambe", "sch": "3 x 12-20", "rir": "1-2", "rest": "45-60 sec", "rs": 60, "steps": ["Vârfurile pe marginea suportului, călcâiele libere în aer.", "Coboară controlat până simți întinderea jos (2 sec).", "Ridică-te complet pe vârfuri, ține 1 sec sus."], "cue": "Amplitudine completă: întindere jos, contracție maximă sus."}, "b": {"name": "Pallof Press la cablu", "tgt": "Core (anti-rotație)", "sch": "3 x 12/parte", "rir": "1-2", "rest": "", "rs": 0, "steps": ["Perpendicular pe cablu, mânerul la piept cu ambele mâini.", "Împinge drept în față fără să te răsucești; ține 1-2 sec.", "Revino la piept controlat. Schimbă partea."], "cue": "Fii statuie - nu lăsa cablul să te răsucească."}}]}, "A2": {"label": "Ziua A2", "sub": "Full body · variantă", "list": [{"name": "Extensii de șold la bancă 45°", "tgt": "Fesieri / femurali", "sch": "3 x 10-15", "rir": "2-3", "rest": "2 min", "rs": 120, "steps": ["Fixează gleznele, corpul aliniat; opțional greutate la piept.", "Coboară din șold cu spatele neutru (întindere pe fesieri/femurali).", "Ridică strângând fesierii sus, fără să arcui lombarul."], "cue": "Mișcarea din șold, nu din spate."}, {"name": "Lat Pulldown priză largă", "tgt": "Spate (lățime)", "sch": "3 x 8-12", "rir": "2-3", "rest": "2 min", "rs": 120, "steps": ["Priză largă peste umeri, perna fixată.", "Trage bara spre partea de sus a pieptului, coatele în jos.", "Revino lent la întindere completă."], "cue": "Trage spre claviculă, pieptul sus."}, {"name": "Împins gantere înclinat 30°", "tgt": "Piept (superior)", "sch": "3 x 8-12", "rir": "2-3", "rest": "2 min", "rs": 120, "steps": ["Banca la 30°, tălpi pe podea, gantere la nivelul pieptului superior.", "Coboară controlat 2-3 sec (întindere).", "Împinge fără să blochezi violent coatele."], "cue": "Coborâre lentă până simți întinderea."}, {"name": "Leg Curl culcat", "tgt": "Femurali", "sch": "3 x 10-15", "rir": "1-2", "rest": "90 sec", "rs": 90, "steps": ["Perna pe glezne, șoldurile lipite de bancă.", "Trage călcâiele spre fund; ține 1 sec.", "Revino lent controlat."], "cue": "Șoldurile lipite, nu ridica bazinul."}, {"name": "Ridicări laterale", "tgt": "Umeri (lateral)", "sch": "3 x 12-20", "rir": "1-2", "rest": "60-90 sec", "rs": 75, "steps": ["Coatele ușor îndoite, gantere pe lângă corp.", "Ridică lateral până la nivelul umerilor, condus de coate.", "Coboară lent, fără să te ajuți din corp."], "cue": "Condu cu coatele, nu cu palmele."}, {"sp": true, "d": {"name": "Abducție la cablu (sau bandă)", "tgt": "Gluteus medius", "sch": "3 x 15-20", "rir": "1-2", "rest": "60 sec", "rs": 60, "steps": ["Gleznieră (sau bandă) pe glezna exterioară, ține-te de suport.", "Ridică piciorul lateral controlat, trunchiul stabil.", "Revino lent. Schimbă piciorul."], "cue": "Fără să te înclini în partea opusă."}, "v": {"name": "Curl la cablu cu bară", "tgt": "Biceps", "sch": "3 x 10-12", "rir": "1-2", "rest": "60-90 sec", "rs": 75, "steps": ["Cablu jos + bară dreaptă, coatele lipite de coaste.", "Flexează spre umeri fără să tragi cu spatele.", "Coboară lent 3 sec."], "cue": "Tensiune constantă; coatele fixe."}}, {"ss": true, "note": "Gambe, apoi imediat Pallof (fără pauză). Apoi 45-60 sec si reia. De 3 ori.", "a": {"name": "Ridicări pe vârfuri din șezut (gambe)", "tgt": "Gambe (solear)", "sch": "3 x 12-20", "rir": "1-2", "rest": "45-60 sec", "rs": 60, "steps": ["Perna pe coapse, vârfurile pe suport, călcâiele libere.", "Coboară controlat până la întindere completă jos.", "Ridică pe vârfuri, ține 1 sec sus; fără să sari."], "cue": "Coborâre completă, contracție maximă sus."}, "b": {"name": "Pallof Press la cablu", "tgt": "Core (anti-rotație)", "sch": "3 x 12/parte", "rir": "1-2", "rest": "", "rs": 0, "steps": ["Perpendicular pe cablu, mânerul la piept cu ambele mâini.", "Împinge drept în față fără să te răsucești; ține 1-2 sec.", "Revino la piept controlat. Schimbă partea."], "cue": "Fii statuie - nu lăsa cablul să te răsucească."}}]}, "B2": {"label": "Ziua B2", "sub": "Full body · variantă", "list": [{"name": "Leg Press (tălpi sus)", "tgt": "Fesieri / femurali", "sch": "3 x 12-15", "rir": "2-3", "rest": "2-2.5 min", "rs": 150, "steps": ["Tălpile sus și late pe platformă.", "Împinge din călcâie; coboară controlat.", "Bazinul lipit de scaun; nu bloca genunchii sus."], "cue": "Tălpi sus mută efortul pe fesieri/femurali."}, {"name": "Ramat la aparat (suport pe piept)", "tgt": "Spate (grosime)", "sch": "3 x 8-12", "rir": "2-3", "rest": "2 min", "rs": 120, "steps": ["Piept lipit de pad, prinde mânerele.", "Trage coatele mult în spate, strânge omoplații.", "Revino controlat fără să desprinzi pieptul."], "cue": "Ca și cum ai strivi ceva între omoplați."}, {"name": "Împins umeri la aparat", "tgt": "Umeri (presă)", "sch": "3 x 8-12", "rir": "2-3", "rest": "2 min", "rs": 120, "steps": ["Spate sprijinit, mânerele la nivelul umerilor.", "Împinge deasupra fără să blochezi violent.", "Coboară controlat."], "cue": "Traiectorie ghidată, coloana neutră."}, {"name": "Extensii triceps deasupra capului", "tgt": "Triceps (întindere)", "sch": "3 x 10-15", "rir": "1-2", "rest": "60-90 sec", "rs": 75, "steps": ["Cu spatele la cablu, funia deasupra capului, coatele lângă urechi.", "Coboară controlat în spatele capului (întindere).", "Extinde sus fără să lași coatele să zboare în afară."], "cue": "Coatele ascunse lângă urechi tot timpul."}, {"name": "Ridicări laterale la cablu", "tgt": "Umeri (lateral)", "sch": "3 x 12-20", "rir": "1-2", "rest": "60-90 sec", "rs": 75, "steps": ["Perpendicular pe cablu, mânerul în mâna dinspre exterior.", "Ridică lateral până la nivelul umărului.", "Coboară lent. Schimbă brațul."], "cue": "Tensiune constantă; fără balans."}, {"sp": true, "d": {"name": "Hip Thrust", "tgt": "Gluteus maximus", "sch": "3 x 8-12", "rir": "2-3", "rest": "2 min", "rs": 120, "steps": ["Omoplații pe bancă, bara peste șolduri, tălpile la lățimea umerilor.", "Împinge prin călcâie până corpul e drept; strânge fesierii 1 sec sus.", "Coboară controlat 2-3 sec."], "cue": "Genunchii la ~90°, nu-i lăsa să cadă în interior."}, "v": {"name": "Curl cu gantere (alternativ)", "tgt": "Biceps", "sch": "3 x 8-12", "rir": "1-2", "rest": "60-90 sec", "rs": 75, "steps": ["În picioare sau pe bancă, coatele lângă corp.", "Flexează, poți alterna brațele.", "Coboară controlat 2-3 sec."], "cue": "Coatele fixe; fără balans."}}, {"ss": true, "note": "Gambe, apoi imediat Pallof (fără pauză). Apoi 45-60 sec si reia. De 3 ori.", "a": {"name": "Ridicări pe vârfuri din șezut (gambe)", "tgt": "Gambe (solear)", "sch": "3 x 12-20", "rir": "1-2", "rest": "45-60 sec", "rs": 60, "steps": ["Perna pe coapse, vârfurile pe suport, călcâiele libere.", "Coboară controlat până la întindere completă jos.", "Ridică pe vârfuri, ține 1 sec sus; fără să sari."], "cue": "Coborâre completă, contracție maximă sus."}, "b": {"name": "Pallof Press la cablu", "tgt": "Core (anti-rotație)", "sch": "3 x 12/parte", "rir": "1-2", "rest": "", "rs": 0, "steps": ["Perpendicular pe cablu, mânerul la piept cu ambele mâini.", "Împinge drept în față fără să te răsucești; ține 1-2 sec.", "Revino la piept controlat. Schimbă partea."], "cue": "Fii statuie - nu lăsa cablul să te răsucească."}}]}};
+const ORDER = ["warm","A1","B1","A2","B2"];
+const MON = ["ian","feb","mar","apr","mai","iun","iul","aug","sep","oct","noi","dec"];
+function today(){let d=new Date();return d.getDate()+" "+MON[d.getMonth()];}
+function load(k){try{return JSON.parse(localStorage.getItem(k)||"null");}catch(e){return null;}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+let pref = load("wk:pref") || {person:"vlad", day:"A1"};
+let person = pref.person, day = pref.day;
+if(ORDER.indexOf(day)<0) day="A1";
+function stKey(){return "wk:"+person+":"+day;}
+function getState(){let s=load(stKey())||{};s.c=s.c||{};s.w=s.w||{};s.p=s.p||{};return s;}
+let state = getState();
+function persist(){save(stKey(),state);save("wk:pref",{person,day});}
+
+function fmt(sec){let m=Math.floor(sec/60),s=sec%60;return m+":"+(s<10?"0":"")+s;}
+const main=document.getElementById("main");
+function pv(item){return person==="diana"?item.d:item.v;}
+function isDone(uid){return state.c[uid]===true;}
+function chkBtn(uid){let d=isDone(uid);return '<button class="chk '+(d?"yes":"no")+'" data-u="'+uid+'">'+(d?"\u2713":"\u2717")+'</button>';}
+function weightInput(uid){let v=state.w[uid]!=null?state.w[uid]:"";return '<input class="wt" inputmode="decimal" placeholder="kg" data-u="'+uid+'" value="'+v+'">';}
+function restBtn(rs){return rs?'<button class="rest" data-sec="'+rs+'">&#9201; '+fmt(rs)+'</button>':'';}
+function chips(o){let c='<div class="chips"><span class="chip">'+o.sch+'</span><span class="chip">RIR '+o.rir+'</span>';
+  if(o.rest)c+='<span class="chip">Pauză '+o.rest+'</span>';return c+'</div>';}
+function stepsList(a){if(!a||!a.length)return '';let h='<ol class="steps">';a.forEach(s=>h+='<li>'+s+'</li>');return h+'</ol>';}
+function cueBox(t){return '<div class="cue"><b>Indiciu cheie</b>'+t+'</div>';}
+function histLine(uid){let p=state.p[uid];return p?'<div class="hist">Data trecută: <b>'+p.w+' kg</b> · '+p.d+'</div>':'';}
+function body(o,uid){return chips(o)+stepsList(o.steps)+cueBox(o.cue)
+  +'<div class="controls">'+chkBtn(uid)+weightInput(uid)+restBtn(o.rs)+'</div>'+histLine(uid);}
+
+function render(){
+  document.body.dataset.person=person;
+  document.getElementById("days").innerHTML=ORDER.map(k=>'<button data-d="'+k+'" class="'+(k===day?"on":"")+'">'+DATA[k].label+'</button>').join("");
+  document.getElementById("person").querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.p===person));
+  const D=DATA[day];
+  document.getElementById("pday").textContent=D.label+(D.sub?" · "+D.sub:"");
+  let html="";
+  if(D.type==="warm"){
+    D.items.forEach((it,i)=>{let uid=day+"-"+i,done=isDone(uid);
+      html+='<div class="card'+(done?" done":"")+'"><div class="crow"><div class="num">'+(i+1)+'</div>'
+        +'<div style="flex:1"><div class="nm">'+it.name+'</div><div class="warmnote">'+it.note+'</div></div></div>'
+        +'<div class="controls">'+chkBtn(uid)+'</div></div>';});
+  } else {
+    D.list.forEach((it,i)=>{let uid=day+"-"+i;
+      if(it.ss){
+        let ssd=isDone(uid+"-a")&&isDone(uid+"-b");
+        html+='<div class="card ss'+(ssd?" done":"")+'"><p class="sslabel">'+(i+1)+' · Superserie - gambe + core</p>';
+        [["a","A"],["b","B"]].forEach(([k,tag],idx)=>{let o=it[k],su=uid+"-"+k;
+          html+='<div class="sssub'+(idx===0?" first":"")+'"><div class="crow"><div class="num">'+tag+'</div>'
+            +'<div style="flex:1"><div class="nm">'+o.name+'</div><div class="tgt">'+o.tgt+'</div></div></div>'
+            +body(o,su)+'</div>';});
+        html+='<p class="ssnote">'+it.note+'</p></div>';
+      } else if(it.sp){
+        let o=pv(it),done=isDone(uid);
+        html+='<div class="card split'+(done?" done":"")+'"><div class="crow"><div class="num">'+(i+1)+'</div>'
+          +'<div style="flex:1"><span class="who">'+(person==="vlad"?"Vlad":"Diana")+'</span>'
+          +'<div class="nm">'+o.name+'</div><div class="tgt">'+(o.tgt||"Slot personalizat")+'</div></div></div>'+body(o,uid)+'</div>';
+      } else {
+        let done=isDone(uid);
+        html+='<div class="card'+(done?" done":"")+'"><div class="crow"><div class="num">'+(i+1)+'</div>'
+          +'<div style="flex:1"><div class="nm">'+it.name+'</div><div class="tgt">'+it.tgt+'</div></div></div>'+body(it,uid)+'</div>';
+      }
+    });
+  }
+  main.innerHTML=html;updateProgress();
+}
+function allDone(uid,n){let a=state.c[uid];if(!a)return false;for(let i=0;i<n;i++)if(!a[i])return false;return true;}
+function progressUnits(){const D=DATA[day];let list=[];
+  if(D.type==="warm"){D.items.forEach((it,i)=>list.push({uid:day+"-"+i}));}
+  else D.list.forEach((it,i)=>{let uid=day+"-"+i;
+    if(it.ss){list.push({uid:uid+"-a"});list.push({uid:uid+"-b"});}else list.push({uid:uid});});
+  return list;}
+function updateProgress(){let u=progressUnits(),tot=u.length,done=0;u.forEach(x=>{if(isDone(x.uid))done++;});
+  let pct=tot?Math.round(done/tot*100):0;
+  document.getElementById("pfill").style.width=pct+"%";
+  document.getElementById("ptxt").textContent=done+"/"+tot+" exerciții · "+pct+"%";}
+
+main.addEventListener("click",e=>{
+  const s=e.target.closest(".chk");
+  if(s){let u=s.dataset.u;state.c[u]=!isDone(u);persist();render();return;}
+  const r=e.target.closest(".rest");if(r){startRest(+r.dataset.sec);return;}});
+main.addEventListener("change",e=>{const w=e.target.closest(".wt");if(w){state.w[w.dataset.u]=w.value;persist();}});
+document.getElementById("days").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;day=b.dataset.d;state=getState();persist();render();});
+document.getElementById("person").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;person=b.dataset.p;state=getState();persist();render();});
+document.getElementById("reset").addEventListener("click",()=>{
+  if(confirm("Resetez bifele pentru "+DATA[day].label+" ("+(person==="vlad"?"Vlad":"Diana")+")? Greutatile si istoricul raman."))
+    {state.c={};persist();render();}});
+document.getElementById("finish").addEventListener("click",()=>{
+  if(!confirm("Salvez greutatile de azi in istoric si golesc bifele? ("+(person==="vlad"?"Vlad":"Diana")+", "+DATA[day].label+")"))return;
+  let t=today();progressUnits().forEach(u=>{let w=state.w[u.uid];if(w!=null&&w!=="")state.p[u.uid]={w:w,d:t};});
+  state.c={};persist();render();});
+
+let tRem=0,tInt=null,ac=null;
+const timer=document.getElementById("timer"),tcount=document.getElementById("tcount");
+function beep(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+  for(let k=0;k<2;k++){let o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;o.connect(g);g.connect(ac.destination);
+    let t=ac.currentTime+k*0.28;g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.35,t+0.02);
+    g.gain.exponentialRampToValueAtTime(0.0001,t+0.22);o.start(t);o.stop(t+0.24);}}catch(e){}}
+function tick(){tRem--;tcount.textContent=fmt(Math.max(tRem,0));
+  if(tRem<=0){clearInterval(tInt);tInt=null;beep();try{navigator.vibrate&&navigator.vibrate([200,120,200]);}catch(e){}
+    timer.classList.add("ring");setTimeout(()=>timer.classList.remove("ring","show"),1600);}}
+function startRest(sec){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();}catch(e){}
+  tRem=sec;tcount.textContent=fmt(tRem);timer.classList.add("show");timer.classList.remove("ring");
+  if(tInt)clearInterval(tInt);tInt=setInterval(tick,1000);}
+document.getElementById("tadd").addEventListener("click",()=>{tRem+=15;tcount.textContent=fmt(tRem);if(!tInt)tInt=setInterval(tick,1000);timer.classList.remove("ring");});
+document.getElementById("tstop").addEventListener("click",()=>{if(tInt)clearInterval(tInt);tInt=null;timer.classList.remove("show","ring");});
+render();
+</script>
+</body>
+</html>
